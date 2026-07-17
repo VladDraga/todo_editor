@@ -4,10 +4,12 @@ export const Editor = styled.form`
     display: flex;
     align-items: center;
     justify-content: center;
+    color: #000;
 `
 
 export const ToDoInput = styled.textarea`
     border: 1px solid #777777;
+    color: #000;
     resize: none;
     width: 200px;
     height: 25px;
@@ -24,4 +26,5 @@ export const Save = styled.button`
     border-radius: 5px;
     margin-top: 10px;
     cursor: pointer;
+    color: #000;
 `

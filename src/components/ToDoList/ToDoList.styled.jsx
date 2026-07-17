@@ -5,12 +5,12 @@ export const ToDo = styled.li`
   gap: 10px;
   justify-content: space-between;
   align-items: center;
-  color: rgb(255, 255, 255);
+  color: #000;
 
   p {
     max-width: 400px;
     text-wrap: wrap;
-    color: rgb(255, 255, 255);
+    color: #000;
   }
 
   input:checked ~ p {
@@ -18,14 +18,14 @@ export const ToDo = styled.li`
   }
 `;
 export const DeleteBtn = styled.button`
-  border: 1px solid rgb(255, 255, 255);
+  border: 1px solid rgb(0, 0, 0);
   border-radius: 10%;
   background: transparent;
-  color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
 
   &:focus,
   &:hover {
-    border: 1px solid #917575;
-    color: #917575;
+    border: 1px solid #000000;
+    color: #aca4a4;
   }
 `;
