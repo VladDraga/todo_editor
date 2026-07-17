@@ -12,39 +12,42 @@ Error generating stack: `+e.message+`
   max-width: 1000px;
   padding: 0 15px;
   margin: 0 auto;
+  color: #000;
 `,Yn=o((e=>{var t=Symbol.for(`react.transitional.element`);function n(e,n,r){var i=null;if(r!==void 0&&(i=``+r),n.key!==void 0&&(i=``+n.key),`key`in n)for(var a in r={},n)a!==`key`&&(r[a]=n[a]);else r=n;return n=r.ref,{$$typeof:t,type:e,key:i,ref:n===void 0?null:n,props:r}}e.jsx=n,e.jsxs=n})),Xn=o(((e,t)=>{t.exports=Yn()}))(),Zn=({children:e})=>(0,Xn.jsx)(Jn,{children:e}),Qn=qn.li`
   display: flex;
   gap: 10px;
   justify-content: space-between;
   align-items: center;
-  color: rgb(255, 255, 255);
+  color: #000;
 
   p {
     max-width: 400px;
     text-wrap: wrap;
-    color: rgb(255, 255, 255);
+    color: #000;
   }
 
   input:checked ~ p {
     text-decoration: line-through;
   }
 `,$n=qn.button`
-  border: 1px solid rgb(255, 255, 255);
+  border: 1px solid rgb(0, 0, 0);
   border-radius: 10%;
   background: transparent;
-  color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
 
   &:focus,
   &:hover {
-    border: 1px solid #917575;
-    color: #917575;
+    border: 1px solid #000000;
+    color: #aca4a4;
   }
 `;function er({toDos:e,onDeleteToDo:t,onChecked:n}){return(0,Xn.jsx)(`ul`,{children:e.map(({id:e,text:r,completed:i})=>(0,Xn.jsxs)(Qn,{children:[(0,Xn.jsx)(`input`,{type:`checkbox`,defaultChecked:!!i,onChange:t=>n(e,t.currentTarget.checked)}),(0,Xn.jsx)(`p`,{children:r}),(0,Xn.jsx)($n,{type:`button`,onClick:()=>t(e),children:`X`})]},e))})}var tr=qn.form`
     display: flex;
     align-items: center;
     justify-content: center;
+    color: #000;
 `,nr=qn.textarea`
     border: 1px solid #777777;
+    color: #000;
     resize: none;
     width: 200px;
     height: 25px;
@@ -59,4 +62,5 @@ Error generating stack: `+e.message+`
     border-radius: 5px;
     margin-top: 10px;
     cursor: pointer;
+    color: #000;
 `,ir=class extends _.Component{state={message:``};handleChange=e=>{this.setState({message:e.currentTarget.value})};handleSubmit=e=>{e.preventDefault(),this.props.onSubmit(this.state.message),this.setState({message:``})};render(){return(0,Xn.jsxs)(tr,{onSubmit:this.handleSubmit,children:[(0,Xn.jsx)(nr,{name:`message`,id:`message`,onChange:this.handleChange,value:this.state.message}),(0,Xn.jsx)(rr,{type:`submit`,children:`Додати`})]})}},ar=class extends _.Component{state={toDos:b,filter:``};addToDo=e=>{let t={id:y(),text:e,completed:!1};this.setState(({toDos:e})=>({toDos:[...e,t]}))};deleteToDo=e=>{this.setState(t=>({toDos:t.toDos.filter(t=>t.id!=e)}))};onChecked=(e,t)=>{let n=this.state.toDos.map(n=>n.id===e?{...n,completed:t}:n);this.setState({toDos:n})};render(){let{toDos:e}=this.state,t=0;return e.forEach(e=>{e.completed==1&&(t+=1)}),(0,Xn.jsxs)(Zn,{children:[(0,Xn.jsxs)(`div`,{children:[(0,Xn.jsxs)(`p`,{children:[`Всього задач: `,e.length]}),(0,Xn.jsxs)(`p`,{children:[`Виконано: `,t]})]}),(0,Xn.jsx)(ir,{onSubmit:this.addToDo}),(0,Xn.jsx)(er,{toDos:this.state.toDos,onDeleteToDo:this.deleteToDo,onChecked:this.onChecked})]})}};(0,v.createRoot)(document.getElementById(`root`)).render((0,Xn.jsx)(_.StrictMode,{children:(0,Xn.jsx)(ar,{})}));
